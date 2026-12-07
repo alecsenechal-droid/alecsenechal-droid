@@ -23,6 +23,10 @@ Pour moi, **un problème, ça se trouve avant de se régler.** Que ce soit pour 
 
 🛠️ **Ce sur quoi je travaille :** Automatisations & productivité personnelle · Outils internes & CRM sur mesure · Analytics sportif & synchronisation de données
 
+🤝 **Ouvert aux stages, au mentorat et aux projets où l'on apprend autant qu'on contribue.**
+
+<a href="https://www.linkedin.com/in/alec-s%C3%A9n%C3%A9chal-7322bb40a/"><img src="https://img.shields.io/badge/LinkedIn-Alec_S%C3%A9n%C3%A9chal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Mon LinkedIn"></a>
+
 ### Projet vedette : TempGauge
 
 <a href="https://github.com/alecsenechal-droid/TempGauge">
