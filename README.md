@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/mascotte.png" width="140" alt="Mon avatar animé">
+<p><img src="assets/mascotte.png" width="140" alt="Mon avatar animé"></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=4F8DF7&center=true&vCenter=true&width=600&lines=Un+probl%C3%A8me%2C+%C3%A7a+se+trouve+avant+de+se+r%C3%A9gler;G%C3%A9nie+industriel+%C3%97+IA;Observer+%C2%B7+Cerner+%C2%B7+Construire+%C2%B7+Optimiser" alt="Un problème, ça se trouve avant de se régler">
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=4F8DF7&center=true&vCenter=true&width=600&lines=Un+probl%C3%A8me%2C+%C3%A7a+se+trouve+avant+de+se+r%C3%A9gler;G%C3%A9nie+industriel+%C3%97+IA;Observer+%C2%B7+Cerner+%C2%B7+Construire+%C2%B7+Optimiser" alt="Un problème, ça se trouve avant de se régler"></p>
 
 </div>
 
